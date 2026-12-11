@@ -55,7 +55,7 @@ This diagram illustrates the intended architecture, not a fixed workflow or a cl
 | Repository | Purpose |
 | --- | --- |
 | [docs](https://github.com/blackout-factory/docs) | Vision, architecture, specifications, and governance principles. |
-| [sandbox-blog-intents](https://github.com/blackout-factory/sandbox-blog-intents) | Incremental business intents for an experimental To-Do List application. |
+| [sandbox-todo-intents](https://github.com/blackout-factory/sandbox-todo-intents) | Incremental business intents for an experimental To-Do List application. |
 | [sandbox-todo-factory](https://github.com/blackout-factory/sandbox-todo-factory) | A product-specific factory composition for the To-Do List experiment. |
 | [sandbox-todo-app](https://github.com/blackout-factory/sandbox-todo-app) | The target product of the To-Do List factory. |
 
